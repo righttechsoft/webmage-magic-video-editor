@@ -1,0 +1,12 @@
+{
+  "baseUrl": "http://127.0.0.1:4173",
+  "fps": 25,
+  "steps": [
+    { "do": "hover", "target": { "role": "link", "name": "Projects" }, "note": "show the sidebar", "at": 1.0 },
+    { "do": "type", "target": { "label": "Project name" }, "text": "Spring launch site", "note": "name the project", "at": 2.5 },
+    { "do": "click", "target": { "role": "button", "name": "Create project" }, "note": "create it", "writes": true, "at": 5.5 },
+    { "do": "waitFor", "target": { "role": "status" } },
+    { "do": "scroll", "by": 300, "note": "scroll down" },
+    { "do": "wait", "seconds": 0.8 }
+  ]
+}

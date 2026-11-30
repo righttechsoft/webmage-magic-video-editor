@@ -1,0 +1,39 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+
+# media and intermediate files stay out of git
+projects/**/work/
+projects/**/out/
+projects/**/public/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.gif
+
+# saved browser logins (the session itself is a credential)
+projects/**/auth/
+storage-state*.json
+cookies*.json
+*.har
+
+# brand art and generated images in projects (remove these lines if you want to commit your own art)
+projects/**/*.png
+projects/**/*.jpg
+projects/**/*.webp
+projects/**/*.ico
+projects/**/*.pdf
+
+# built skill zip (attached to GitHub releases instead)
+magic-video-editor.zip

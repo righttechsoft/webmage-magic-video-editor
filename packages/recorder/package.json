@@ -1,0 +1,16 @@
+{
+  "name": "@magic-video/recorder",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@magic-video/core": "workspace:*",
+    "playwright": "1.64.1"
+  }
+}

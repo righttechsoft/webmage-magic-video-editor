@@ -1,0 +1,19 @@
+{
+  "name": "@magic-video/pipeline",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "vedit": "./src/cli.ts"
+  },
+  "scripts": {
+    "vedit": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.10.1",
+    "@magic-video/core": "workspace:*",
+    "@magic-video/remotion": "workspace:*",
+    "@magic-video/recorder": "workspace:*"
+  }
+}

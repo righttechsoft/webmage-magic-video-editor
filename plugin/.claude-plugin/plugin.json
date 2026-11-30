@@ -1,0 +1,8 @@
+{
+  "name": "magic-video-editor",
+  "version": "1.0.0",
+  "description": "Plan, record, narrate and render product tutorials and shorts with Claude Code: the skill behind the WebMage Magic Video Editor.",
+  "author": { "name": "Right Tech Soft" },
+  "homepage": "https://github.com/righttechsoft/webmage-magic-video-editor",
+  "repository": "https://github.com/righttechsoft/webmage-magic-video-editor"
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "name": "Sample: Magic Video Editor",
+  "mode": "talking-head",
+  "sources": [
+    {
+      "id": "narration",
+      "path": "work/narration.wav",
+      "kind": "narration"
+    }
+  ],
+  "segments": [],
+  "cuts": [],
+  "base": "work/narration.wav",
+  "presenter": "none",
+  "camera": [],
+  "looks": [],
+  "mute": [],
+  "stage": [],
+  "sfx": [
+    {
+      "at": 6.4,
+      "sound": "ding",
+      "volume": 0.25
+    },
+    {
+      "at": 7.6,
+      "sound": "ding",
+      "volume": 0.25
+    },
+    {
+      "at": 8.8,
+      "sound": "ding",
+      "volume": 0.25
+    },
+    {
+      "at": 10,
+      "sound": "ding",
+      "volume": 0.25
+    },
+    {
+      "at": 12.55,
+      "sound": "whoosh",
+      "volume": 0.22
+    },
+    {
+      "at": 19.7,
+      "sound": "whooshOut",
+      "volume": 0.16
+    },
+    {
+      "at": 20.9,
+      "sound": "pop",
+      "volume": 0.28
+    },
+    {
+      "at": 22.1,
+      "sound": "pop",
+      "volume": 0.28
+    },
+    {
+      "at": 23.3,
+      "sound": "pop",
+      "volume": 0.28
+    },
+    {
+      "at": 26.8,
+      "sound": "whoosh",
+      "volume": 0.22
+    },
+    {
+      "at": 27.25,
+      "sound": "ding",
+      "volume": 0.24
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov-01-keyword",
+      "start": 0.6,
+      "end": 5.2,
+      "kind": "keyword",
+      "text": "Magic Video Editor",
+      "sub": "One plan file. One render.",
+      "icon": "sparkle",
+      "side": "center"
+    },
+    {
+      "id": "ov-02-checks",
+      "start": 5.6,
+      "end": 12.2,
+      "kind": "checks",
+      "items": [
+        {
+          "text": "Narration in your own cloned voice",
+          "at": 6.4
+        },
+        {
+          "text": "Screen recordings timed to the words",
+          "at": 7.6
+        },
+        {
+          "text": "Animated graphics like these",
+          "at": 8.8
+        },
+        {
+          "text": "A loudness-mastered final",
+          "at": 10
+        }
+      ],
+      "title": "What it makes",
+      "side": "center"
+    },
+    {
+      "id": "ov-03-flow",
+      "start": 20.4,
+      "end": 26.6,
+      "kind": "flow",
+      "title": "How it works",
+      "nodes": [
+        {
+          "text": "Plan",
+          "at": 20.9,
+          "icon": "scroll"
+        },
+        {
+          "text": "Record",
+          "at": 22.1,
+          "icon": "bolt"
+        },
+        {
+          "text": "Render",
+          "at": 23.3,
+          "icon": "wand"
+        }
+      ]
+    },
+    {
+      "id": "ov-04-section",
+      "start": 26.8,
+      "end": 30,
+      "kind": "section",
+      "title": "Your turn",
+      "eyebrow": "Magic Video Editor",
+      "style": "full"
+    }
+  ],
+  "broll": [],
+  "screens": [
+    {
+      "id": "scr-01",
+      "start": 12.6,
+      "end": 20,
+      "label": "The demo app, recorded with: vedit record sample",
+      "trimStart": 0,
+      "speed": 1,
+      "bubble": "none",
+      "frame": "browser",
+      "url": "127.0.0.1:4173",
+      "src": "work/recording/screen.mp4",
+      "retime": {
+        "parts": [
+          {
+            "src": "work/recording/screen.mp4",
+            "anchors": [
+              [
+                0.5,
+                0
+              ],
+              [
+                2.7,
+                1.4
+              ],
+              [
+                5.5,
+                3.6
+              ],
+              [
+                6.7,
+                5
+              ],
+              [
+                7.6,
+                6.4
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "kit": "kit"
+}
